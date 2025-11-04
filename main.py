@@ -1,2 +1,2 @@
 print("hello")
-print ("you're a monkey")
+print ("you're funny")
